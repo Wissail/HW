@@ -177,6 +177,7 @@ int w9() {
 	else if (10000 <= a) {
 		cout << "Ваша скидка 15%" << endl;
 	}
+	return 0;
 }
 
 int w10() {
@@ -194,6 +195,7 @@ int w10() {
 	else {
 		cout << "Такого времени нет" << endl;
 	}
+	return 0;
 }
 
 

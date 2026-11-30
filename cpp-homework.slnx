@@ -7,6 +7,8 @@
   <Project Path="hw02/hw02.vcxproj" Id="f979fadd-babb-4525-a9d9-7dad0c3d78ac" />
   <Project Path="hw03/hw03.vcxproj" Id="4c1e57da-6bba-4db2-965f-b2e135db0136" />
   <Project Path="hw04/hw04.vcxproj" Id="d5cb061f-574a-451a-a200-1cdf6e52cedb" />
+  <Project Path="hw05/hw05.vcxproj" Id="78355861-7f90-4078-ac52-587a3245718e" />
+  <Project Path="hw06/hw06.vcxproj" Id="347f19e1-07dd-43d3-bc5a-3eb7976d3ec2" />
   <Project Path="hw08/hw08.vcxproj" Id="3768a9a4-a352-47f8-8a41-306c819e33bd" />
   <Project Path="hw09/hw09.vcxproj" Id="c746c10d-96b4-4317-9392-4f2ac4636a30" />
   <Project Path="hw11/hw11.vcxproj" Id="2e0b4c2c-9ee3-4e30-b6e3-6ed4c4a145f6" />
