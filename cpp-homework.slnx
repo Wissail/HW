@@ -12,4 +12,7 @@
   <Project Path="hw08/hw08.vcxproj" Id="3768a9a4-a352-47f8-8a41-306c819e33bd" />
   <Project Path="hw09/hw09.vcxproj" Id="c746c10d-96b4-4317-9392-4f2ac4636a30" />
   <Project Path="hw11/hw11.vcxproj" Id="2e0b4c2c-9ee3-4e30-b6e3-6ed4c4a145f6" />
+  <Project Path="hw12/hw12.vcxproj" Id="6ce3b0a8-906e-4c24-8e74-2c4c05b7ae7a" />
+  <Project Path="hw13/hw13.vcxproj" Id="32f58f03-7b04-475c-92b7-4f4e2f3ca5bc" />
+  <Project Path="hw14/hw14.vcxproj" Id="250c3d36-354a-44f0-a13b-d083c77c64e6" />
 </Solution>
