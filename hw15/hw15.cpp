@@ -101,5 +101,14 @@ int w4() {
 int main() {
 	setlocale(LC_ALL, "RU");
 	srand(time(NULL));
-	w4();
+	int w;
+	cout << "Выберите задание (1-4): ";
+	cin >> w;
+	switch (w) {
+	case 1: w1(); break;
+	case 2: w2(); break;
+	case 3: w3(); break;
+	case 4: w4(); break;
+	default: cout << "Нет такого задания";
+	}
 }
